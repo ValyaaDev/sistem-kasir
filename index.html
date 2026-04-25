@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>POS PRO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h2>REZA STORE</h2>
+    <button onclick="showPage('dashboard')">Dashboard</button>
+    <button onclick="showPage('kasir')">Kasir</button>
+    <button onclick="showPage('produk')">Produk</button>
+    <button onclick="showPage('keuangan')">Keuangan</button>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+
+    <div class="header">
+      <h1 id="title">Dashboard</h1>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div id="dashboard" class="page">
+      <div class="cards">
+        <div class="card green">Pemasukan<br><b id="income">Rp 0</b></div>
+        <div class="card red">Pengeluaran<br><b id="expense">Rp 0</b></div>
+        <div class="card blue">Transaksi<br><b id="trx">0</b></div>
+      </div>
+    </div>
+
+    <!-- KASIR -->
+    <div id="kasir" class="page hidden">
+      <div class="kasir-layout">
+        <div class="produk-grid" id="produkKasir"></div>
+
+        <div class="cart">
+          <h3>Keranjang</h3>
+          <ul id="cartList"></ul>
+
+          <h2>Total: Rp <span id="total">0</span></h2>
+
+          <button onclick="bayar()">Bayar (Enter)</button>
+          <button class="danger" onclick="clearCart()">Clear</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUK -->
+    <div id="produk" class="page hidden">
+      <h2>Tambah Produk</h2>
+      <input id="nama" placeholder="Nama Produk">
+      <input id="harga" type="number" placeholder="Harga">
+      <input id="foto" placeholder="URL Foto">
+      <button onclick="tambahProduk()">Simpan</button>
+
+      <div class="produk-grid" id="produkList"></div>
+    </div>
+
+    <!-- KEUANGAN -->
+    <div id="keuangan" class="page hidden">
+      <h2>Pengeluaran</h2>
+      <input id="exp" type="number" placeholder="Nominal">
+      <button onclick="tambahPengeluaran()">Tambah</button>
+    </div>
+
+  </div>
+</div>
+
+<!-- STRUK -->
+<div id="struk" class="struk hidden">
+  <div class="struk-box">
+    <h2>🧾 STRUK</h2>
+    <div id="strukContent"></div>
+
+    <button onclick="printStruk()">🖨️ Print</button>
+    <button class="danger" onclick="tutupStruk()">Tutup</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

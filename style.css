@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI';
+  background: #0f172a;
+  color: white;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  background: #1e293b;
+  padding: 20px;
+}
+
+.sidebar button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background: #334155;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.sidebar button:hover {
+  background: #475569;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+}
+
+.header {
+  background: #1e293b;
+  padding: 15px;
+}
+
+.page {
+  padding: 20px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* DASHBOARD */
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.green { background: #16a34a; }
+.red { background: #dc2626; }
+.blue { background: #2563eb; }
+
+/* KASIR */
+.kasir-layout {
+  display: flex;
+  gap: 20px;
+}
+
+.produk-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  flex: 2;
+}
+
+.produk {
+  background: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.produk:hover {
+  transform: scale(1.05);
+}
+
+.produk img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.produk .info {
+  padding: 10px;
+}
+
+.cart {
+  width: 300px;
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.cart li {
+  display: flex;
+  justify-content: space-between;
+  background: #334155;
+  margin-bottom: 5px;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #22c55e;
+  color: white;
+}
+
+.danger {
+  background: #dc2626;
+}
+
+/* STRUK */
+.struk {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.struk-box {
+  background: white;
+  color: black;
+  padding: 20px;
+  width: 300px;
+  border-radius: 10px;
+}
+
+.struk-item {
+  display: flex;
+  justify-content: space-between;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #struk, #struk * {
+    visibility: visible;
+  }
+}
